@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca | Histórias interativas</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #11110f;
+      color: #eee9df;
+      font-family: Georgia, serif;
+    }
+
+    header {
+      padding: 25px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #37342f;
+    }
+
+    .logo {
+      font-size: 21px;
+      letter-spacing: 3px;
+    }
+
+    nav a {
+      color: #c9c0b2;
+      text-decoration: none;
+      font-size: 13px;
+      margin-left: 18px;
+    }
+
+    .hero {
+      padding: 95px 8% 85px;
+      max-width: 900px;
+    }
+
+    .tag {
+      color: #c19b72;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 11px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 8vw, 75px);
+      font-weight: normal;
+      line-height: 1.08;
+      margin: 28px 0;
+    }
+
+    .hero p {
+      color: #b9b2a7;
+      font-size: 17px;
+      line-height: 1.8;
+      max-width: 520px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 15px 24px;
+      background: #c19b72;
+      color: #171512;
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    .library {
+      padding: 55px 8%;
+      background: #191815;
+    }
+
+    .library h2 {
+      font-size: 30px;
+      font-weight: normal;
+      margin-bottom: 15px;
+    }
+
+    .library p {
+      color: #aaa296;
+      line-height: 1.7;
+    }
+
+    .story {
+      margin-top: 35px;
+      padding: 28px;
+      border: 1px solid #484035;
+      max-width: 500px;
+    }
+
+    .story span {
+      color: #c19b72;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .story h3 {
+      font-size: 25px;
+      font-weight: normal;
+      margin: 15px 0;
+    }
+
+    footer {
+      padding: 30px 8%;
+      color: #817a70;
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">✦ BIBLIOTECA</div>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#historias">Histórias</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <span class="tag">Um universo de possibilidades</span>
+
+      <h1>Nem toda história termina na última página.</h1>
+
+      <p>
+        Entre personagens complexos, escolhas difíceis e
+        caminhos inesperados, descubra histórias que mudam
+        conforme as decisões de quem as lê.
+      </p>
+
+      <a class="button" href="#historias">EXPLORAR HISTÓRIAS →</a>
+    </section>
+
+    <section class="library" id="historias">
+      <span class="tag">Explore</span>
+      <h2>Biblioteca de histórias</h2>
+
+      <p>
+        Um espaço para narrativas, descobertas e decisões.
+        Novas histórias serão adicionadas aqui.
+      </p>
+
+      <article class="story">
+        <span>Em breve · Primeira história</span>
+        <h3>Uma história ainda sem nome</h3>
+        <p>
+          Algumas perguntas não possuem respostas simples.
+          E algumas escolhas deixam marcas.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Um projeto independente de histórias interativas.
+  </footer>
+
+</body>
+</html>
